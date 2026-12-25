@@ -12,6 +12,7 @@ Bilgisayar mühendisliği öğrencisiyim (Kütahya Dumlupınar Üniversitesi, be
 
 | Proje | Ne yapıyor? | Teknolojiler |
 |---|---|---|
+| [coklu-iha-rota-planlama](https://github.com/Berat8777/coklu-iha-rota-planlama) | A* ve RRT* ile çoklu İHA için 3 boyutlu rota planlama | Python, NumPy, Matplotlib |
 | [YOLOPV2](https://github.com/Berat8777/YOLOPV2) | Robotaksi için şerit takibi ve direksiyon açısı hesabı | Python, PyTorch, OpenCV |
 | [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Robotaksi için U-Net ile şerit bölütleme | Python, TensorFlow |
 | [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Gerçek zamanlı şüpheli işlem tespiti | FastAPI, RabbitMQ, Redis, React |

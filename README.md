@@ -12,6 +12,7 @@ I'm a computer engineering student at Kütahya Dumlupınar University, expected 
 
 | Project | What it does | Technologies |
 |---|---|---|
+| [coklu-iha-rota-planlama](https://github.com/Berat8777/coklu-iha-rota-planlama) | 3D path planning for multiple UAVs with A* and RRT* | Python, NumPy, Matplotlib |
 | [YOLOPV2](https://github.com/Berat8777/YOLOPV2) | Lane tracking and steering angle calculation for Robotaxi | Python, PyTorch, OpenCV |
 | [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Lane segmentation with U-Net for Robotaxi | Python, TensorFlow |
 | [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Real-time detection of suspicious transactions | FastAPI, RabbitMQ, Redis, React |
