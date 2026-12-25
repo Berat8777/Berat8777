@@ -1,21 +1,23 @@
-# Merhaba, ben Ali Berat Algün
+# Hi, I'm Ali Berat Algün
 
-Bilgisayar mühendisliği öğrencisiyim (Kütahya Dumlupınar Üniversitesi, beklenen mezuniyet Haziran 2027). Bilgisayarla görü, otonom sistemler ve yazılım geliştirme üzerine çalışıyorum.
+🇹🇷 [Türkçe oku](README.tr.md)
 
-- **TEKNOFEST Robotaksi 2024:** Türkiye ikincisi olan ekibin otonom sürüş yazılım lideriydim.
-- **Şu an:** Kros Otomotiv'de uzun dönem bilgi işlem stajyeriyim.
-- **İlgi alanlarım:** görüntü işleme, derin öğrenme, rota planlama, İHA'lar için yapay zeka.
+I'm a computer engineering student at Kütahya Dumlupınar University, expected to graduate in June 2027. I work on computer vision, autonomous systems and software development.
 
-## Projeler
+- **TEKNOFEST Robotaxi 2024:** I was an autonomous driving software developer on DUSCART, the team that placed second in Türkiye.
+- **Now:** Long-term software and information systems intern at Kros Otomotiv.
+- **Interests:** image processing, deep learning, path planning, AI for UAVs.
 
-| Proje | Ne yapıyor? | Teknolojiler |
+## Projects
+
+| Project | What it does | Technologies |
 |---|---|---|
-| [YOLOPV2](https://github.com/Berat8777/YOLOPV2) | Robotaksi için şerit takibi ve direksiyon açısı hesabı | Python, PyTorch, OpenCV |
-| [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Robotaksi için U-Net ile şerit bölütleme | Python, TensorFlow |
-| [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Gerçek zamanlı şüpheli işlem tespiti | FastAPI, RabbitMQ, Redis, React |
-| [secure-mail-analyzer](https://github.com/Berat8777/secure-mail-analyzer) | E-posta ve URL'lerde kimlik avı analizi | Java, Spring Boot, Angular |
-| [Phishy-Hub](https://github.com/Berat8777/Phishy-Hub) | Ekip içi yönetim, sohbet ve yapay zeka asistanı platformu (staj projesi) | Node.js, Vue, PostgreSQL |
+| [YOLOPV2](https://github.com/Berat8777/YOLOPV2) | Lane tracking and steering angle calculation for Robotaxi | Python, PyTorch, OpenCV |
+| [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Lane segmentation with U-Net for Robotaxi | Python, TensorFlow |
+| [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Real-time detection of suspicious transactions | FastAPI, RabbitMQ, Redis, React |
+| [secure-mail-analyzer](https://github.com/Berat8777/secure-mail-analyzer) | Phishing analysis for emails and URLs | Java, Spring Boot, Angular |
+| [Phishy-Hub](https://github.com/Berat8777/Phishy-Hub) | Internal management, chat and AI assistant platform (internship project) | Node.js, Vue, PostgreSQL |
 
-## İletişim
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/ali-berat-algun)
