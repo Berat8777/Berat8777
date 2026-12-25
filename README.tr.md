@@ -16,7 +16,7 @@ Bilgisayar mühendisliği öğrencisiyim (Kütahya Dumlupınar Üniversitesi, be
 | [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Robotaksi için U-Net ile şerit bölütleme | Python, TensorFlow |
 | [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Gerçek zamanlı şüpheli işlem tespiti | FastAPI, RabbitMQ, Redis, React |
 | [secure-mail-analyzer](https://github.com/Berat8777/secure-mail-analyzer) | E-posta ve URL'lerde kimlik avı analizi | Java, Spring Boot, Angular |
-| [Phishy-Hub](https://github.com/Berat8777/Phishy-Hub) | Ekip içi yönetim, sohbet ve yapay zeka asistanı platformu (staj projesi) | Node.js, Vue, PostgreSQL |
+| [CrewDesk](https://github.com/Berat8777/crew-desk) | Ekip içi yönetim, sohbet ve yapay zeka asistanı platformu (staj projesi) | Node.js, Vue, PostgreSQL |
 
 ## İletişim
 

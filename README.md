@@ -16,7 +16,7 @@ I'm a computer engineering student at Kütahya Dumlupınar University, expected 
 | [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Lane segmentation with U-Net for Robotaxi | Python, TensorFlow |
 | [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Real-time detection of suspicious transactions | FastAPI, RabbitMQ, Redis, React |
 | [secure-mail-analyzer](https://github.com/Berat8777/secure-mail-analyzer) | Phishing analysis for emails and URLs | Java, Spring Boot, Angular |
-| [Phishy-Hub](https://github.com/Berat8777/Phishy-Hub) | Internal management, chat and AI assistant platform (internship project) | Node.js, Vue, PostgreSQL |
+| [CrewDesk](https://github.com/Berat8777/crew-desk) | Internal management, chat and AI assistant platform (internship project) | Node.js, Vue, PostgreSQL |
 
 ## Contact
 
