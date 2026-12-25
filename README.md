@@ -12,12 +12,12 @@ I'm a computer engineering student at Kütahya Dumlupınar University, expected 
 
 | Project | What it does | Technologies |
 |---|---|---|
-| [coklu-iha-rota-planlama](https://github.com/Berat8777/coklu-iha-rota-planlama) | 3D path planning for multiple UAVs with A* and RRT* | Python, NumPy, Matplotlib |
+| [multi-uav-path-planning](https://github.com/Berat8777/multi-uav-path-planning) | 3D path planning for multiple UAVs with A* and RRT* | Python, NumPy, Matplotlib |
 | [YOLOPV2](https://github.com/Berat8777/YOLOPV2) | Lane tracking and steering angle calculation for Robotaxi | Python, PyTorch, OpenCV |
 | [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Lane segmentation with U-Net for Robotaxi | Python, TensorFlow |
 | [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Real-time detection of suspicious transactions | FastAPI, RabbitMQ, Redis, React |
 | [secure-mail-analyzer](https://github.com/Berat8777/secure-mail-analyzer) | Phishing analysis for emails and URLs | Java, Spring Boot, Angular |
-| [CrewDesk](https://github.com/Berat8777/crew-desk) | Internal management, chat and AI assistant platform (internship project) | Node.js, Vue, PostgreSQL |
+| [CrewDesk](https://github.com/Berat8777/crew-desk) | Internal management, chat and AI assistant platform | Node.js, Vue, PostgreSQL |
 
 ## Contact
 
