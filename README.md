@@ -1,16 +1,21 @@
-## Hi there 👋
+# Merhaba, ben Ali Berat Algün
 
-<!--
-**Berat8777/Berat8777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bilgisayar mühendisliği öğrencisiyim (Kütahya Dumlupınar Üniversitesi, beklenen mezuniyet Haziran 2027). Bilgisayarla görü, otonom sistemler ve yazılım geliştirme üzerine çalışıyorum.
 
-Here are some ideas to get you started:
+- **TEKNOFEST Robotaksi 2024:** Türkiye ikincisi olan ekibin otonom sürüş yazılım lideriydim.
+- **Şu an:** Kros Otomotiv'de uzun dönem bilgi işlem stajyeriyim.
+- **İlgi alanlarım:** görüntü işleme, derin öğrenme, rota planlama, İHA'lar için yapay zeka.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projeler
+
+| Proje | Ne yapıyor? | Teknolojiler |
+|---|---|---|
+| [YOLOPV2](https://github.com/Berat8777/YOLOPV2) | Robotaksi için şerit takibi ve direksiyon açısı hesabı | Python, PyTorch, OpenCV |
+| [Unet-Train-Tensorflow](https://github.com/Berat8777/Unet-Train-Tensorflow) | Robotaksi için U-Net ile şerit bölütleme | Python, TensorFlow |
+| [Fraud-Detection](https://github.com/Berat8777/Fraud-Detection) | Gerçek zamanlı şüpheli işlem tespiti | FastAPI, RabbitMQ, Redis, React |
+| [secure-mail-analyzer](https://github.com/Berat8777/secure-mail-analyzer) | E-posta ve URL'lerde kimlik avı analizi | Java, Spring Boot, Angular |
+| [Phishy-Hub](https://github.com/Berat8777/Phishy-Hub) | Ekip içi yönetim, sohbet ve yapay zeka asistanı platformu (staj projesi) | Node.js, Vue, PostgreSQL |
+
+## İletişim
+
+[LinkedIn](https://www.linkedin.com/in/ali-berat-algun)
